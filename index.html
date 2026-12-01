@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ec">
+  <title>Mókusos Matekkaland!</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap');
+    :root{font-family:'DM Sans',sans-serif;color:#314750;background:#fff8ec;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 10% 12%,#fff 0,transparent 28%),radial-gradient(ellipse at 92% 84%,#fce5d3 0,transparent 28%),#fff8ec}.shell{width:min(100% - 32px,920px);margin:auto;padding:22px 0}.topbar{display:flex;align-items:center;justify-content:space-between;margin:0 10px 18px}.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:white;box-shadow:0 5px 16px #593c2010;font-size:25px}.brand strong,.brand small{display:block}.brand strong{font:900 16px Nunito,sans-serif}.brand small{color:#87969a;font-size:11px;font-weight:700;letter-spacing:.4px}.badge{padding:9px 14px;border:1px solid #f3ebdf;border-radius:99px;background:white;color:#61737a;font-size:12px;font-weight:800}.card{overflow:hidden;border:1px solid #f2eadf;border-radius:28px;background:white;box-shadow:0 22px 65px #60472912}.intro{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;min-height:290px;padding:34px 58px 25px;background:linear-gradient(110deg,#fffaf3,#fff5e9)}.eyebrow{margin:0 0 8px;color:#df956c;font-size:10px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}.intro h1{margin:0;color:#283c48;font:900 clamp(34px,5vw,43px)/1.02 Nunito,sans-serif;letter-spacing:-1.5px}.intro h1 span{color:#e8845f}.lead{max-width:370px;margin:12px 0 17px;color:#718087;font-size:14px;line-height:1.6}.rules{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #f2e9df;border-radius:12px;background:white;color:#687b7e;font-size:12px}.rules b{color:#455c62}.rules i{color:#e89777;font-style:normal}.art{position:relative;display:grid;place-items:center;min-height:220px}.sun{position:absolute;width:194px;height:194px;border-radius:50%;background:#ffe5b9}.squirrel{position:relative;z-index:1;font-size:150px;line-height:1;filter:drop-shadow(0 8px 7px #61401c1c)}.acorn{position:absolute;z-index:2;right:13%;bottom:22px;font-size:48px;transform:rotate(15deg)}.spark{position:absolute;color:#e8ad52;font-size:26px}.s1{top:14px;right:18%}.s2{left:10%;top:68px;font-size:19px}.play{min-height:225px;padding:21px 58px}.start-panel{display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:14px;min-height:135px;padding:22px;background:#fbfcfa;border:1px solid #edf1eb;border-radius:19px}.start-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#edf5ee;font-size:24px}.start-panel h2,.result h2{margin:0 0 4px;font:900 19px Nunito,sans-serif}.start-panel p,.result-copy>p{margin:0;color:#829095;font-size:12px;line-height:1.55}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:45px;padding:0 18px;border:0;border-radius:12px;background:#e98661;color:white;font:800 13px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 5px 12px #df805134;transition:.15s}.button:hover{transform:translateY(-1px);background:#dc7551}.button:focus-visible,input:focus-visible{outline:3px solid #f5bb91;outline-offset:3px}.quiz{max-width:510px;margin:auto}.quiz-head{display:flex;justify-content:space-between;align-items:center;color:#4f656c;font-size:13px;font-weight:800}.quiz-head small{color:#a1abad;font-weight:600}.score{color:#899395;font-size:12px}.score b{color:#e4ad43;font-size:16px}.track{height:8px;margin:12px 0 18px;overflow:hidden;border-radius:9px;background:#f2f2ee}.track span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#94c9a3,#c5d979);transition:width .25s}.equation{display:flex;align-items:center;justify-content:center;gap:13px;color:#314750;font:900 clamp(34px,7vw,46px) Nunito,sans-serif}.operator{color:#b6c1be;font-size:.75em}.answer-box{display:grid;place-items:center;width:76px;height:59px;border:2px solid #e1ede3;border-radius:14px;background:#fbfefb}.answer-box input{width:100%;height:100%;border:0;outline:0;background:transparent;text-align:center;color:#375b49;font:900 30px Nunito,sans-serif}.feedback{min-height:28px;margin:9px 0 5px;text-align:center;color:#9aa5a5;font-size:13px}.feedback.good{color:#559c68;font-weight:800}.feedback.bad{color:#d97859;font-weight:800}.submit{display:flex;min-width:160px;margin:auto}.timerline{margin:13px 0 0;text-align:center;color:#a0aaaa;font-size:11px}.result{display:grid;grid-template-columns:55px 1fr;align-items:center;gap:10px;max-width:510px;margin:auto}.result-emoji{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#fff4df;font-size:25px}.result-copy .eyebrow{margin-bottom:4px}.result-copy h2{font-size:21px}.result-copy .success{color:#61a775}.result-copy .retry{color:#df956c}.result-time{margin-top:5px!important}.reward{grid-column:2;margin-top:8px}.reward img{display:block;width:min(100%,360px);max-height:160px;object-fit:cover;border:4px solid white;border-radius:14px;box-shadow:0 5px 18px #41432920}.reward span{display:block;margin-top:6px;color:#83918e;font-size:11px;font-weight:700}.result-actions{grid-column:2;margin-top:8px}.footer{display:flex;justify-content:center;gap:7px;padding:13px;border-top:1px solid #f2eee7;color:#a3aaa7;font-size:10px;font-weight:700}.footer span:first-child{font-size:14px}.heart{color:#e99c79}.note{margin:16px 0 0;text-align:center;color:#b1aaa0;font-size:11px} [hidden]{display:none!important}
+    @media(max-width:650px){.shell{width:min(100% - 20px,500px);padding-top:14px}.topbar{margin:0 4px 12px}.badge{font-size:10px;padding:8px 10px}.card{border-radius:22px}.intro{grid-template-columns:1fr;min-height:0;padding:25px 22px 10px}.intro-copy{text-align:center}.intro h1{font-size:36px}.lead{margin:10px auto 13px}.rules{justify-content:center}.art{min-height:185px}.sun{width:164px;height:164px}.squirrel{font-size:128px}.acorn{right:18%;bottom:17px;font-size:39px}.play{padding:16px 18px;min-height:208px}.start-panel{grid-template-columns:44px 1fr;gap:11px;padding:16px;min-height:0}.start-icon{width:42px;height:42px;font-size:21px}.start-panel h2{font-size:17px}.start-panel .button{grid-column:1/-1;width:100%}.equation{gap:8px}.answer-box{width:67px;height:55px}.result{grid-template-columns:48px 1fr;gap:9px}.result-emoji{width:43px;height:43px}.reward,.result-actions{grid-column:1/-1}.result-actions .button{width:100%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#" aria-label="Mókusos Matekkaland főoldal"><span class="brand-mark" aria-hidden="true">🐿️</span><span><strong>Mókusos Matekkaland</strong><small>ERDEI SZÁMKALAND</small></span></a><span class="badge">🌰 100-as számkör</span></header>
+    <section class="card" aria-label="Mókusos Matekkaland játék">
+      <div class="intro"><div class="intro-copy"><p class="eyebrow">Készen állsz?</p><h1>Mókusos<br><span>Matekkaland!</span></h1><p class="lead">Összeadás és kivonás 100-as számkörben. Segíts a kis mókusnak makkot gyűjteni!</p><div class="rules"><span aria-hidden="true">⭐</span><span><b>10 kérdés</b><i>•</i><b>9 helyes válasz = jutalomkép</b></span></div></div><div class="art" aria-label="Vidám mókus makkot tart az erdőben" role="img"><span class="sun"></span><span class="spark s1">✦</span><span class="spark s2">✦</span><span class="squirrel" aria-hidden="true">🐿️</span><span class="acorn" aria-hidden="true">🌰</span></div></div>
+      <div class="play">
+        <div class="start-panel" id="start-panel"><div class="start-icon" aria-hidden="true">🌳</div><div><h2>Indulhat a kaland?</h2><p>Oldj meg 10 vidám feladatot! Nyugodtan gondolkodhatsz, az idő csak emlékbe kerül.</p></div><button class="button" id="start-button" type="button">Játék indítása <span aria-hidden="true">→</span></button></div>
+        <div class="quiz" id="quiz-panel" hidden><div class="quiz-head"><div id="question-count">1. kérdés <small>/ 10</small></div><div class="score"><b>🌰</b> <span id="score">0</span> pont</div></div><div class="track" role="progressbar" aria-label="Haladás" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><span id="progress-bar"></span></div><form id="answer-form"><div class="equation" aria-label="Feladat"><span id="number-a">44</span><span class="operator" id="operation">+</span><span id="number-b">28</span><span class="operator">=</span><label class="answer-box"><input id="answer" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="100" aria-label="Válasz" autocomplete="off" required></label></div><p class="feedback" id="feedback" aria-live="polite">Írd be az eredményt!</p><button class="button submit" id="submit-button" type="submit">Ellenőrzöm <span aria-hidden="true">✓</span></button></form><p class="timerline">⏱ Eltelt idő: <b id="timer">0:00</b></p></div>
+        <div class="result" id="result-panel" hidden aria-live="polite"><div class="result-emoji" id="result-emoji">🎉</div><div class="result-copy"><p class="eyebrow" id="result-eyebrow">Eredmény</p><h2 id="result-title">Eredmény</h2><p id="result-message"></p><p class="result-time" id="result-time"></p></div><div class="reward" id="reward" hidden><img alt="A jutalomképed"><span>🎁 A mai meglepetésképed</span></div><div class="result-actions"><button class="button" id="restart-button" type="button">Új játék <span aria-hidden="true">↻</span></button></div></div>
+      </div>
+      <footer class="footer"><span>🐿️</span> Mókusos Matekkaland <span class="heart">♥</span></footer>
+    </section><p class="note">Minden feladat egy újabb makk! <span aria-hidden="true">🌰</span></p>
+  </main>
+  <script>
+    'use strict';
+    const TOTAL = 10;
+    const REWARD_THRESHOLD = 9;
+    // Add each available reward filename here. No server-side folder listing is needed.
+    const REWARD_IMAGES = Array.from({length: 21}, (_, index) => `images/pic-${index + 1}.jpg`);
+    const $ = (selector) => document.querySelector(selector);
+    const startPanel = $('#start-panel'), quizPanel = $('#quiz-panel'), resultPanel = $('#result-panel');
+    const answerInput = $('#answer'), feedback = $('#feedback'), progress = $('.track');
+    let questions = [], index = 0, score = 0, locked = false, startedAt = 0, timerInterval;
+
+    function shuffle(items) {
+      for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
+      return items;
+    }
+    function makeQuestion(type) {
+      // Borrow/carry is determined from the ones column, so the task types stay explicit.
+      let a, b;
+      do {
+        if (type === 'add-no-carry') { a = 10 + Math.floor(Math.random() * 80); b = 10 + Math.floor(Math.random() * 90); if (a + b > 100 || a % 10 + b % 10 >= 10) continue; return {a,b,op:'+',answer:a+b,type}; }
+        if (type === 'add-carry') { a = 10 + Math.floor(Math.random() * 80); b = 10 + Math.floor(Math.random() * 90); if (a + b > 100 || a % 10 + b % 10 < 10) continue; return {a,b,op:'+',answer:a+b,type}; }
+        if (type === 'add-one') { a = 10 + Math.floor(Math.random() * 89); b = 1 + Math.floor(Math.random() * 9); if (a+b>100) continue; return {a,b,op:'+',answer:a+b,type}; }
+        if (type === 'sub-one') { a = 10 + Math.floor(Math.random() * 90); b = 1 + Math.floor(Math.random() * 9); if (a < b) continue; return {a,b,op:'−',answer:a-b,type}; }
+        a = 10 + Math.floor(Math.random() * 90); b = 10 + Math.floor(Math.random() * a);
+        if (type === 'sub-no-borrow' && (a%10 < b%10)) continue;
+        if (type === 'sub-borrow' && (a%10 >= b%10)) continue;
+        if (a <= b) continue;
+        return {a,b,op:'−',answer:a-b,type};
+      } while (true);
+    }
+    function makeQuestions() {
+      // Exactly five of each operation; all six requested task forms appear each round.
+      const types = shuffle(['add-no-carry','add-no-carry','add-carry','add-carry','add-one','sub-one','sub-no-borrow','sub-no-borrow','sub-borrow','sub-borrow']);
+      const result = [];
+      for (const type of types) {
+        let q, tries = 0;
+        do { q = makeQuestion(type); tries++; } while (result.some(old => old.a===q.a && old.b===q.b && old.op===q.op) && tries < 100);
+        result.push(q);
+      }
+      return result;
+    }
+    function updateProgress() {
+      $('#question-count').innerHTML = `${Math.min(index+1,TOTAL)}. kérdés <small>/ ${TOTAL}</small>`;
+      $('#score').textContent = score;
+      $('#progress-bar').style.width = `${index / TOTAL * 100}%`;
+      progress.setAttribute('aria-valuenow', index);
+    }
+    function showQuestion() {
+      const q = questions[index]; $('#number-a').textContent=q.a; $('#number-b').textContent=q.b; $('#operation').textContent=q.op;
+      answerInput.value=''; answerInput.disabled=false; locked=false;
+      feedback.textContent='Írd be az eredményt!'; feedback.className='feedback';
+      $('#submit-button').innerHTML='Ellenőrzöm <span aria-hidden="true">✓</span>';
+      updateProgress(); answerInput.focus({preventScroll:true});
+    }
+    function updateTimer() {
+      const seconds=Math.floor((Date.now()-startedAt)/1000);
+      $('#timer').textContent=`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;
+    }
+    function startGame() {
+      questions=makeQuestions(); index=0; score=0; locked=false;
+      $('#reward').hidden=true; $('#reward img').removeAttribute('src');
+      clearInterval(timerInterval); startedAt=Date.now(); $('#timer').textContent='0:00'; timerInterval=setInterval(updateTimer,1000);
+      startPanel.hidden=true; resultPanel.hidden=true; quizPanel.hidden=false; showQuestion();
+    }
+    function finishGame() {
+      clearInterval(timerInterval); updateTimer(); quizPanel.hidden=true; resultPanel.hidden=false;
+      const passed=score>=REWARD_THRESHOLD;
+      $('#result-emoji').textContent=passed?'🎉':'💪';
+      $('#result-eyebrow').textContent=passed?'Szuper munka!':'Szép próbálkozás!';
+      $('#result-eyebrow').className=`eyebrow ${passed?'success':'retry'}`;
+      $('#result-title').textContent=passed?'Megvan a jutalom!':'Még egy kis gyakorlás!';
+      $('#result-message').textContent=`${score} helyes válaszod lett a 10-ből. ${passed?'A mókus nagyon büszke rád!':'Gyakorolj még egy kicsit, és próbáld újra!'}`;
+      $('#result-time').textContent=`⏱ Eltelt idő: ${$('#timer').textContent}`;
+      const reward=$('#reward'); reward.hidden=!passed;
+      if (passed) {
+        const image=$('#reward img');
+        const candidates=shuffle([...REWARD_IMAGES]);
+        image.hidden=true;
+        image.onerror=()=>{ image.hidden=true; $('#reward span').textContent='A jutalomkép most nem érhető el. Szép munka!'; };
+        image.onload=()=>{ image.hidden=false; $('#reward span').textContent='🎁 A mai meglepetésképed'; };
+        if (candidates.length) { image.src=candidates[0]; image.alt='Jutalomkép: '+candidates[0].split('/').pop(); }
+        else $('#reward span').textContent='A jutalomkép most nem érhető el. Szép munka!';
+      }
+      $('#progress-bar').style.width='100%'; progress.setAttribute('aria-valuenow',TOTAL);
+    }
+    $('#answer-form').addEventListener('submit',(event)=>{
+      event.preventDefault(); if(locked || answerInput.value.trim()==='') return;
+      locked=true; answerInput.disabled=true; const q=questions[index], correct=Number(answerInput.value)===q.answer;
+      if(correct) score++;
+      feedback.textContent=correct?'Így van! Ügyes vagy! 🐿️':`A helyes válasz: ${q.answer}. Semmi baj, próbálkozunk tovább!`;
+      feedback.className=`feedback ${correct?'good':'bad'}`; $('#score').textContent=score;
+      $('#submit-button').innerHTML=index===TOTAL-1?'Eredmény <span aria-hidden="true">→</span>':'Következő <span aria-hidden="true">→</span>';
+      setTimeout(()=>{ index++; if(index>=TOTAL) finishGame(); else showQuestion(); },900);
+    });
+    $('#start-button').addEventListener('click',startGame);
+    $('#restart-button').addEventListener('click',startGame);
+  </script>
+</body>
+</html>
