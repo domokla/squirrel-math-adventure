@@ -77,28 +77,23 @@
       for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
       return items;
     }
-    function makeQuestion(type) {
-      // Borrow/carry is determined from the ones column, so the task types stay explicit.
-      let a, b;
+    function makeQuestion(op) {
+      // Kezdő nehézség: a második tag minden feladatban egyjegyű.
+      let a, b, answer;
       do {
-        if (type === 'add-no-carry') { a = 10 + Math.floor(Math.random() * 80); b = 10 + Math.floor(Math.random() * 90); if (a + b > 100 || a % 10 + b % 10 >= 10) continue; return {a,b,op:'+',answer:a+b,type}; }
-        if (type === 'add-carry') { a = 10 + Math.floor(Math.random() * 80); b = 10 + Math.floor(Math.random() * 90); if (a + b > 100 || a % 10 + b % 10 < 10) continue; return {a,b,op:'+',answer:a+b,type}; }
-        if (type === 'add-one') { a = 10 + Math.floor(Math.random() * 89); b = 1 + Math.floor(Math.random() * 9); if (a+b>100) continue; return {a,b,op:'+',answer:a+b,type}; }
-        if (type === 'sub-one') { a = 10 + Math.floor(Math.random() * 90); b = 1 + Math.floor(Math.random() * 9); if (a < b) continue; return {a,b,op:'−',answer:a-b,type}; }
-        a = 10 + Math.floor(Math.random() * 90); b = 10 + Math.floor(Math.random() * a);
-        if (type === 'sub-no-borrow' && (a%10 < b%10)) continue;
-        if (type === 'sub-borrow' && (a%10 >= b%10)) continue;
-        if (a <= b) continue;
-        return {a,b,op:'−',answer:a-b,type};
-      } while (true);
+        a = 10 + Math.floor(Math.random() * 90);
+        b = 1 + Math.floor(Math.random() * 9);
+        answer = op === '+' ? a + b : a - b;
+      } while (answer > 100 || answer < 0);
+      return {a, b, op, answer};
     }
     function makeQuestions() {
-      // Exactly five of each operation; all six requested task forms appear each round.
-      const types = shuffle(['add-no-carry','add-no-carry','add-carry','add-carry','add-one','sub-one','sub-no-borrow','sub-no-borrow','sub-borrow','sub-borrow']);
+      // Exactly five additions and five subtractions per round.
+      const operations = shuffle(['+','+','+','+','+','−','−','−','−','−']);
       const result = [];
-      for (const type of types) {
+      for (const op of operations) {
         let q, tries = 0;
-        do { q = makeQuestion(type); tries++; } while (result.some(old => old.a===q.a && old.b===q.b && old.op===q.op) && tries < 100);
+        do { q = makeQuestion(op); tries++; } while (result.some(old => old.a===q.a && old.b===q.b && old.op===q.op) && tries < 100);
         result.push(q);
       }
       return result;
